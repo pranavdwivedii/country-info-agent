@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101a2c"><title>Country Intelligence AI</title>
+  <link rel="icon" type="image/svg+xml" href="/static/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <main class="shell">
+    <aside class="sidebar">
+      <a class="brand" href="/"><span class="brand-mark">◎</span><span>Country Intelligence AI</span></a>
+      <div class="side-label">YOUR ASSISTANT</div>
+      <div class="side-card"><span class="pulse"></span><div><strong>Country intelligence</strong><small>Grounded in live country data</small></div></div>
+      <div class="side-label examples-label">TRY ASKING</div>
+      <button class="side-prompt" data-prompt="What is the population of Germany?">◷ <span>Population of Germany</span></button>
+      <button class="side-prompt" data-prompt="What currency does Japan use?">◷ <span>Currency used in Japan</span></button>
+      <button class="side-prompt" data-prompt="What is the capital and population of Brazil?">◷ <span>Capital and population of Brazil</span></button>
+      <button class="side-prompt" data-prompt="Tell me the official languages of India.">◷ <span>Languages of India</span></button>
+      <div class="sidebar-bottom"><span class="shield">◇</span><span>Answers sourced from<br><strong>REST Countries API</strong></span></div>
+    </aside>
+    <section class="main-panel">
+      <header class="topbar"><div class="mobile-brand">◎ &nbsp;Country Intelligence AI</div><div class="top-status"><span class="pulse"></span> System operational</div><button id="clear" class="clear-btn" title="Clear conversation">↻ <span>New chat</span></button></header>
+      <div class="chat-wrap">
+        <div class="welcome" id="welcome">
+          <div class="globe">🌐</div><div class="eyebrow">COUNTRY INFORMATION ASSISTANT</div>
+          <h1>Explore the world<br><em>with confidence.</em></h1>
+          <p>Your AI-powered country information assistant. Ask about any country and get answers grounded in verified data.</p>
+          <div class="suggestions">
+            <button data-prompt="What is the population of Germany?"><span>◉</span><b>Population of Germany?</b><small>Get the latest population figure</small><i>↗</i></button>
+            <button data-prompt="What currency does Japan use?"><span>＄</span><b>Currency used in Japan?</b><small>Explore currencies and codes</small><i>↗</i></button>
+            <button data-prompt="What is the capital and population of Brazil?"><span>⌖</span><b>Capital of Brazil?</b><small>Discover country essentials</small><i>↗</i></button>
+          </div>
+        </div>
+        <div class="messages" id="messages" aria-live="polite"></div>
+      </div>
+      <div class="composer-area"><div class="composer"><textarea id="question" rows="1" maxlength="500" placeholder="Ask anything about a country..."></textarea><button id="send" aria-label="Send question">↑</button></div><div class="composer-note">Country facts are retrieved live from REST Countries API <span>·</span> Press Enter to send</div></div>
+    </section>
+  </main>
+  <script src="/static/script.js"></script>
+</body></html>
